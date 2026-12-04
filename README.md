@@ -1,0 +1,2 @@
+# Share | Talentos sem Barreiras
+Protótipo demonstrativo. Configure N8N_WEBHOOK_URL na Vercel com a URL de produção do webhook POST. Opcional: N8N_WEBHOOK_SECRET, enviado no cabeçalho X-Webhook-Secret. O webhook recebe sessionId, event, name, phone, consent e message; deve retornar JSON {"reply":"Resposta"}. Use dados fictícios. Antes de uso real, revise privacidade e rate limiting.
